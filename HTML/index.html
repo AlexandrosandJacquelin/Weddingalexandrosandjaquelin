@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elegante Trouwwebsite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="intro-overlay" id="introOverlay" aria-hidden="false">
+    <div class="intro-stage">
+      <button class="envelope-wrapper" id="envelopeTrigger" aria-label="Open de uitnodiging">
+        <div class="envelope" id="envelope">
+          <div class="envelope-shadow"></div>
+          <div class="envelope-back"></div>
+          <div class="envelope-liner"></div>
+          <div class="letter">
+            <div class="letter-inner">
+              <p class="letter-kicker">Met liefde</p>
+              <h1>Jullie zijn uitgenodigd</h1>
+              <p>
+                Met liefde nodigen wij jullie uit om onze bijzondere dag met ons te vieren.
+              </p>
+              <button class="enter-site-btn" id="enterSiteBtn">Ga naar onze website</button>
+            </div>
+          </div>
+          <div class="envelope-side envelope-side-left"></div>
+          <div class="envelope-side envelope-side-right"></div>
+          <div class="envelope-front"></div>
+          <div class="address-label">
+            <span class="address-name">Ava &amp; Luca</span>
+            <span class="address-line">Uitnodiging voor onze trouwdag</span>
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="wax-seal">❤</div>
+        </div>
+      </button>
+      <p class="intro-hint">Klik op de envelop om de uitnodiging te openen</p>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Ava <span>&</span> Luca</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigatie" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#home">Home</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#venue">Venue</a>
+        <a href="#travel">Travel</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Together with our loved ones</p>
+        <h1>Ava &amp; Luca</h1>
+        <p class="hero-date">14 September 2027 · Toscane, Italië</p>
+        <a href="#" class="primary-btn">RSVP</a>
+      </div>
+    </section>
+
+    <section class="welcome-section section-padding">
+      <div class="container narrow">
+        <p class="section-label">Welkom</p>
+        <h2>Een dag vol liefde, warmte en onvergetelijke momenten</h2>
+        <p class="section-text">
+          We kijken ernaar uit om samen met onze familie en vrienden een intieme, stijlvolle en feestelijke dag te beleven. Op deze website vinden jullie alle praktische informatie rondom onze bruiloft.
+        </p>
+      </div>
+    </section>
+
+    <section class="timeline-section section-padding" id="timeline">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Timeline</p>
+          <h2>De planning van onze trouwdag</h2>
+          <p>Deze opzet is eenvoudig aanpasbaar. Vervang de tijden en beschrijvingen later met jullie definitieve programma.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-time">14:00</span>
+            <div class="timeline-card">
+              <h3>Ontvangst</h3>
+              <p>Een warm welkom met een glas bubbels en tijd om rustig aan te komen.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-time">15:00</span>
+            <div class="timeline-card">
+              <h3>Ceremonie</h3>
+              <p>De huwelijksceremonie vindt plaats in de tuin met uitzicht over de heuvels.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-time">16:00</span>
+            <div class="timeline-card">
+              <h3>Toast</h3>
+              <p>We proosten samen op de liefde en genieten van lichte hapjes.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-time">18:30</span>
+            <div class="timeline-card">
+              <h3>Diner</h3>
+              <p>Een sfeervol diner aan lange tafels onder de zachte avondverlichting.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-time">21:00</span>
+            <div class="timeline-card">
+              <h3>Feest</h3>
+              <p>We sluiten de avond af met muziek, dans en een romantische zonsondergang.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="venue-section section-padding" id="venue">
+      <div class="container venue-grid">
+        <div class="venue-content">
+          <p class="section-label">Venue</p>
+          <h2>Een betoverende locatie</h2>
+          <div class="info-card">
+            <h3>Naam van de locatie</h3>
+            <p>Villa Aurelia</p>
+          </div>
+          <div class="info-card">
+            <h3>Adres</h3>
+            <p>Via dei Cipressi 18, 53011 Castellina in Chianti, Italië</p>
+          </div>
+          <div class="info-card">
+            <h3>Korte beschrijving</h3>
+            <p>Een elegante villa in het hart van Toscane, omringd door cipressen, warme stenen muren en een panoramisch uitzicht.</p>
+          </div>
+          <a class="secondary-btn" href="https://maps.google.com" target="_blank" rel="noreferrer">Bekijk routebeschrijving</a>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="Kaart trouwlocatie"
+            src="https://www.google.com/maps?q=Castellina%20in%20Chianti%20Italy&z=12&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="travel-section section-padding" id="travel">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Travel</p>
+          <h2>Reisinformatie voor gasten</h2>
+          <p>Gebruik deze blokken om praktische informatie snel en overzichtelijk te delen.</p>
+        </div>
+
+        <div class="travel-grid">
+          <article class="travel-card">
+            <h3>Parkeren</h3>
+            <p>Er is gratis parkeergelegenheid beschikbaar op het terrein van de locatie. Volg bij aankomst de bewegwijzering.</p>
+          </article>
+          <article class="travel-card">
+            <h3>Openbaar vervoer</h3>
+            <p>Vanaf station Florence kunnen gasten een regionale verbinding richting Siena nemen en vervolgens per taxi verder reizen.</p>
+          </article>
+          <article class="travel-card">
+            <h3>Hotels in de buurt</h3>
+            <p>Voeg hier aanbevolen hotels, afstanden en eventuele kamerblokken of kortingscodes toe.</p>
+          </article>
+          <article class="travel-card">
+            <h3>Taxi of shuttle</h3>
+            <p>Voor de avond kunnen jullie hier een lijst opnemen met taxi-nummers of informatie over een georganiseerde shuttle.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-padding" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">Gallery</p>
+          <h2>Een kleine blik op ons verhaal</h2>
+          <p>Vervang deze afbeeldingen later eenvoudig door jullie eigen foto's.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 1" />
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 2" />
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 3" />
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 4" />
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 5" />
+          </button>
+          <button class="gallery-item" data-full="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1600&q=80">
+            <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="Romantische foto 6" />
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Sluit galerij">×</button>
+    <img id="lightboxImage" src="" alt="Vergrote galerijafbeelding" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
